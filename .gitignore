@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+.claude
+.DS_Store
+.env
+.env.local
+.env.development
+.env.test
+*.log
+*.tsbuildinfo
+.codex
